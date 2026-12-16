@@ -1,0 +1,17 @@
+{
+  "AppVersion": "2.0.6.0",
+  "Title": "Tea, Vinyl & Fields",
+  "Thumbnail": "thumbnail.jpg",
+  "Preview": "preview.gif",
+  "Desc": "A rooftop terrace above the fields: the record spins to whatever is playing on your PC (YouTube Music in the browser), mint tea simmers on a low flame, and the light follows your clock. Click the burner, lantern, string lights and the turntable; settings are behind the gear at the top right. Install the music helper to let the turntable pause, skip and seek.",
+  "Author": "",
+  "License": "",
+  "Contact": "",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "--audio --system-nowplaying",
+  "IsAbsolutePath": false,
+  "Id": null,
+  "Tags": null,
+  "Version": 0
+}

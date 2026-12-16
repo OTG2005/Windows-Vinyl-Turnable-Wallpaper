@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "MWBc/OM2ZuA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mokht\\AppData\\Local\\Claude-Data\\anthropicpbc.claude_fnn82j28hfe8t\\scratch-workspaces\\3a9d01fc-73e3-4f9d-868f-827f522175e4\\9b437baa-6eae-4f2d-b50d-8d801068e1cd\\scratch-2026-12-15-774444\\tea-vinyl-app\\src\\TeaVinylFields\\TeaVinylFields.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mokht\\AppData\\Local\\Claude-Data\\anthropicpbc.claude_fnn82j28hfe8t\\scratch-workspaces\\3a9d01fc-73e3-4f9d-868f-827f522175e4\\9b437baa-6eae-4f2d-b50d-8d801068e1cd\\scratch-2026-12-15-774444\\tea-vinyl-app\\.nuget\\microsoft.web.webview2\\1.0.2903.40\\microsoft.web.webview2.1.0.2903.40.nupkg.sha512",
+    "C:\\Users\\mokht\\AppData\\Local\\Claude-Data\\anthropicpbc.claude_fnn82j28hfe8t\\scratch-workspaces\\3a9d01fc-73e3-4f9d-868f-827f522175e4\\9b437baa-6eae-4f2d-b50d-8d801068e1cd\\scratch-2026-12-15-774444\\tea-vinyl-app\\.nuget\\microsoft.windows.sdk.net.ref\\10.0.19041.56\\microsoft.windows.sdk.net.ref.10.0.19041.56.nupkg.sha512"
+  ],
+  "logs": []
+}

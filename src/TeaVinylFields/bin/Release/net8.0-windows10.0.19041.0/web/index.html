@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tea, Vinyl &amp; Fields</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Lively may call these before the scene is ready: queue until main.js takes over.
+    window.WP = { q: [] };
+    window.livelyPropertyListener = function (n, v) { WP.q.push(['prop', n, v]); };
+    window.livelyCurrentTrack = function (d) { WP.q.push(['track', d]); };
+    window.livelyAudioListener = function (a) { WP.lastAudio = a; };
+  </script>
+</head>
+<body>
+  <div id="stage">
+    <div id="outPlane" class="plane"></div>
+    <div id="terPlane" class="plane"></div>
+  </div>
+  <canvas id="fx"></canvas>
+  <div id="vignette"></div>
+  <div id="vl">
+    <div id="guide"><span></span></div>
+    <div id="card" class="card hidden"><div class="title" dir="auto"></div><div class="artist" dir="auto"></div></div>
+    <div id="tip"></div>
+  </div>
+  <div id="ui">
+    <button id="gear" title="Settings" aria-label="Settings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+    </button>
+    <div id="panel">
+      <header><h2>Tea, Vinyl &amp; Fields</h2><button data-act="close" aria-label="Close">×</button></header>
+      <div class="body"></div>
+      <footer><button data-act="reset">Reset to defaults</button><button data-act="close" class="primary">Done</button></footer>
+    </div>
+    <div id="toast"></div>
+  </div>
+  <pre id="debug" class="hidden"></pre>
+
+  <script src="js/util.js"></script>
+  <script src="js/light.js"></script>
+  <script src="js/sky.js"></script>
+  <script src="js/land.js"></script>
+  <script src="js/life.js"></script>
+  <script src="js/terrace.js"></script>
+  <script src="js/fg.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/helper.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
